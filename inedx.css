@@ -1,0 +1,19 @@
+.button-mostrar{
+    border: 2px solid black;
+    background-color: aliceblue;
+}
+.div-parrafo{
+    width: 200px;
+    height: 200px;
+    margin-top: 20px;
+    background-color: aliceblue;
+    border: 2px solid black;
+}
+.divContenido{
+    border: 3px solid orange
+}
+.button-limpiar{
+    margin-top: 20px;
+    border: 2px solid black;
+    background-color: aliceblue;
+}
